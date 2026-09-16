@@ -2,9 +2,9 @@
 
 **Proprietary — Not Open Source**
 
-Protocolo Sinapsis es una arquitectura para coordinar múltiples inteligencias artificiales y construir decisiones operacionales verificables.
+Protocolo Sinapsis es una metodología propietaria de gobernanza y trazabilidad para coordinar múltiples inteligencias artificiales y construir decisiones operacionales verificables.
 
-Su unidad de valor es la decisión defendible, no la respuesta individual de un modelo. La arquitectura preserva disenso, evidencia, trazabilidad, autoridad humana y resultado histórico.
+Su unidad de valor es la decisión defendible, no la respuesta individual de un modelo. Su arquitectura conceptual preserva disenso, evidencia, trazabilidad, autoridad humana y resultado histórico.
 
 ## Gobernanza y orquestación de IA
 
