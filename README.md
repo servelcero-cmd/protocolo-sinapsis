@@ -1,4 +1,4 @@
-# Protocolo Sinapsis
+# Protocolo Sinapsis | SINATIC
 
 **Proprietary — Not Open Source**
 
@@ -39,6 +39,14 @@ La arquitectura puede servir como marco conceptual para:
 - establecer límites de autoridad y supervisión en procesos organizacionales.
 
 Estos casos son generales y no representan implementaciones, clientes ni resultados acreditados.
+
+## Portafolio de ingeniería y desarrollo tecnológico
+
+SINATIC es la expresión operativa de Protocolo Sinapsis, en desarrollo y validación técnica. Coordina capacidades de IA bajo un centro de control y responsabilidad humana.
+
+- [SINATIC — Arquitectura conceptual](SINATIC.md)
+- [SINATIC — Evidencias seleccionadas de validación técnica](ENGINEERING_VALIDATION.md)
+- [Autoría](AUTHORSHIP.md) · [Licencia propietaria](LICENSE) · [Frontera pública y privada](PUBLIC_PRIVATE_BOUNDARY.md)
 
 ## Información oficial
 
